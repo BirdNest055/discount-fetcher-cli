@@ -621,3 +621,5 @@
 [2026-12-13 04:10:41 +0000] OK — fetched 2 offerings, 2 new products
 [2026-12-14 03:35:33 +0000] Mode: expiry
 [2026-12-14 03:35:33 +0000] NOT DUE — latest pub 'kw52-26-op' (21.12. – 24.12.2026) is valid until 2026-12-24. Today is 2026-12-14. Will fetch after expiry.
+[2026-12-15 09:54:09 +0000] Mode: expiry
+[2026-12-15 09:54:09 +0000] NOT DUE — latest pub 'kw52-26-op' (21.12. – 24.12.2026) is valid until 2026-12-24. Today is 2026-12-15. Will fetch after expiry.
